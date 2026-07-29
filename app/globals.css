@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+    
+  --color-navy-50: #E8EDF5;
+  --color-navy-100: #C5D1E3;
+  --color-navy-200: #A2B5D1;
+  --color-navy-300: #7F99BF;
+  --color-navy-400: #5C7DAD;
+  --color-navy-500: #1A2C4E;
+  --color-navy-600: #15233F;
+  --color-navy-700: #101B30;
+  --color-navy-800: #0A1220;
+  --color-navy-900: #050910;
+    /* رنگ مکمل (نارنجی/خاکستری - برای دکمه‌ها، لینک‌ها، هایلایت)*/
+  --color-coral-50: #FFF0ED;
+  --color-coral-100: #FFD9D1;
+  --color-coral-200: #FFB8A8;
+  --color-coral-300: #FF8F75;
+  --color-coral-400: #FF6642;
+  --color-coral-500: #E64520;
+  --color-coral-600: #CC3612;
+  --color-coral-700: #A82B0E;
+  --color-coral-800: #842208;
+  --color-coral-900: #601804;
+   /* رنگ‌های خنثی برای متن و پس‌زمینه */
+  --color-neutral-50: #F9F9FB;
+  --color-neutral-100: #F0F0F4;
+  --color-neutral-200: #E0E0E8;
+  --color-neutral-300: #C0C0CC;
+  --color-neutral-400: #9A9AAC;
+  --color-neutral-500: #73738C;
+  --color-neutral-600: #5A5A6E;
+  --color-neutral-700: #424252;
+  --color-neutral-800: #2A2A36;
+  --color-neutral-900: #12121A;
+  
+  /* فونت شما */
+  --font-sans: "var(--font-iransans)", system-ui, sans-serif;
+  --bg-noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.05'/%3E%3C/svg%3E");
+}
