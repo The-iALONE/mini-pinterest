@@ -40,7 +40,7 @@ Building admin and user dashboards
   - Manage account settings
   - Manage user-related information
 
--  **Admin Dashboard:**
+- **Admin Dashboard:**
   - Manage users
   - Manage posts
   - Search and filter management data
